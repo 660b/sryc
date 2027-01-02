@@ -113,6 +113,15 @@ const FARMING_INDIRME_ZIP_ADI = "Its_Farming_v1.4.3.zip";
 const FARMING_INDIRME_ZIP_YOLU = `indir/${FARMING_INDIRME_ZIP_ADI}`;
 const FARMING_YT_ID = "Jp6WuiE5HbA";
 
+// Dünya Bayrakları — 198 Ülke Bayrağı (Yatay & Direkli 3 Boyut)
+const FLAGS_SURUM = "1.0.2";
+const FLAGS_OYUN_SURUMU = "Minecraft Bedrock 1.26+";
+const FLAGS_DOSYA_BOYUTU = "433.1 KB";
+const FLAGS_INDIRME_DOSYA_ADI = "Dunya_Bayraklari_v1.0.2.mcaddon";
+const FLAGS_INDIRME_YOLU = `indir/${FLAGS_INDIRME_DOSYA_ADI}`;
+const FLAGS_INDIRME_ZIP_ADI = "Dunya_Bayraklari_v1.0.2.zip";
+const FLAGS_INDIRME_ZIP_YOLU = `indir/${FLAGS_INDIRME_ZIP_ADI}`;
+
 // ============================================================
 // SRYC - Dil Yönetimi (TR / EN)
 // ============================================================
@@ -544,6 +553,30 @@ const UI_TEXT = {
     farming_step_3_desc: "Bir <strong>Hayatta Kalma</strong> dünyasında Kaynak ve Davranış Paketlerinden <em>Its Farming</em> ikilisini etkinleştir. Ek deneysel ayar gerekmez.",
     farming_step_4_title: "Rehberi Aç ve Çiftliğini Kur",
     farming_step_4_desc: "İlk girişte envanterine <strong>Çiftlik Rehberi</strong> otomatik eklenir; sağ tıklayıp tüm ekim, makine, araç ve elmas takas rehberini görerek hemen başla!",
+    title_flags: "Dünya Bayrakları v1.0.2 — SRYC",
+    footer_flags_brand: "SRYC — Dünya Bayrakları",
+    nav_flags_catalog: "Bayraklar & Özellikler",
+    addon_flags_name: "Dünya Bayrakları",
+    flags_title: "Dünya Bayrakları",
+    flags_desc: "Minecraft Bedrock dünyaların için <strong>198 ülke bayrağı</strong> (193 BM üyesi + Filistin, Vatikan, KKTC, Kosova ve Tayvan)! Her bayrak <strong>Küçük (1.5×1)</strong>, <strong>Orta (3×2)</strong> ve <strong>Büyük (6×4)</strong> olmak üzere <strong>duvara asılı yatay</strong> ve <strong>3 / 5.5 / 9 blok direkli</strong> 6 farklı 3D modelde gelir. <strong>9 parçalı kumaş fiziğiyle</strong> rüzgarda gerçekten dalgalanır, <strong>4 direk stili</strong> ve <strong>3 rüzgar hızı</strong> sunar, <strong>tek vuruşta kırılır</strong> ve aramalı görsel <strong>Bayrak Kataloğu</strong> ile saniyeler içinde seçilir!",
+    flags_hero_badge: `${FLAGS_OYUN_SURUMU} • v${FLAGS_SURUM} • 198 Ülke Bayrağı • Ücretsiz`,
+    flags_btn_download: `Ücretsiz İndir .mcaddon (v${FLAGS_SURUM})`,
+    flags_btn_download_zip: `ZIP İndir (v${FLAGS_SURUM})`,
+    flags_downloading: `${FLAGS_INDIRME_DOSYA_ADI} indiriliyor...`,
+    flags_downloading_zip: `${FLAGS_INDIRME_ZIP_ADI} indiriliyor...`,
+    flags_cta_list: "Tüm Özellikleri İncele",
+    flags_featured_sub: "Avrupa, Asya, Okyanusya, Afrika ve Amerika kıtalarından 198 HD vektör bayrak, şeffaf Nepal/İsviçre/Vatikan kesimleri ve akıcı 3D dalgalanma.",
+    flags_catalog_heading: "Bayrak Boyutları, Stiller & Kıtalar",
+    flags_catalog_sub: "Kategori seçebilir veya arama yaparak 6 bayrak boyutunu, 4 direk stilini, rüzgar ayarlarını ve 6 kıta koleksiyonunu inceleyebilirsin.",
+    flags_search_label: "Özellik veya kıta ara",
+    flags_search_ph: "Ara... (ör. büyük, direk, yatay, çelik, avrupa, nepal)",
+    flags_empty: "Aramanıza uygun özellik veya bayrak bulunamadı.",
+    flags_badge_all: (n) => `${n} Özellik & Koleksiyon`,
+    flags_step_1_desc: `Yukarıdaki <strong>İndir</strong> butonuna tıklayarak <code>${FLAGS_INDIRME_DOSYA_ADI}</code> dosyasını (${FLAGS_DOSYA_BOYUTU}) indir.`,
+    flags_step_3_title: "Dünyada Etkinleştir",
+    flags_step_3_desc: "Dünyanın Kaynak ve Davranış Paketlerinden <em>Dünya Bayrakları</em> ikilisini etkinleştir. Ek deneysel ayar gerekmez.",
+    flags_step_4_title: "Kataloğu Aç ve Bayrağını As",
+    flags_step_4_desc: "İlk girişte envanterine <strong>Bayrak Kataloğu</strong> gelir; sağ tıklayıp 198 ülkeden seçim yap, istediğin boyutta yerleştir. Tek vuruşta kırabilir, sağ tıkla özelleştirebilirsin!",
     footer_disclaimer: "Bu site resmi değildir, Mojang veya Microsoft ile bağlantısı yoktur."
   },
   en: {
@@ -967,6 +1000,30 @@ const UI_TEXT = {
     farming_step_3_desc: "In a <strong>Survival</strong> world, enable both the Behavior and Resource packs for <em>Its Farming</em>. No experimental toggles required.",
     farming_step_4_title: "Open the Guide & Build Your Farm",
     farming_step_4_desc: "On first spawn you automatically receive the <strong>Farming Guide Book</strong> — right-click to view every crop, machine recipe, vehicle, and diamond trade!",
+    title_flags: "World Flags v1.0.2 — SRYC",
+    footer_flags_brand: "SRYC — World Flags",
+    nav_flags_catalog: "Flags & Features",
+    addon_flags_name: "World Flags",
+    flags_title: "World Flags",
+    flags_desc: "<strong>198 country flags</strong> for Minecraft Bedrock (193 UN members + Palestine, Vatican City, Northern Cyprus, Kosovo &amp; Taiwan)! Each flag comes in 6 distinct 3D models: <strong>Small (1.5×1)</strong>, <strong>Medium (3×2)</strong>, and <strong>Large (6×4)</strong> in both <strong>wall-mounted horizontal</strong> and <strong>3 / 5.5 / 9-block flagpole</strong> versions. Features <strong>9-segment waving cloth physics</strong>, <strong>4 pole styles</strong>, <strong>3 wind speeds</strong>, <strong>1-hit break</strong>, and a searchable visual <strong>Flag Catalog</strong>!",
+    flags_hero_badge: `${FLAGS_OYUN_SURUMU} • v${FLAGS_SURUM} • 198 Country Flags • Free`,
+    flags_btn_download: `Free Download .mcaddon (v${FLAGS_SURUM})`,
+    flags_btn_download_zip: `Download ZIP (v${FLAGS_SURUM})`,
+    flags_downloading: `Downloading ${FLAGS_INDIRME_DOSYA_ADI}...`,
+    flags_downloading_zip: `Downloading ${FLAGS_INDIRME_ZIP_ADI}...`,
+    flags_cta_list: "Explore All Features",
+    flags_featured_sub: "198 HD vector flags across Europe, Asia, Oceania, Africa & the Americas with transparent Nepal/Switzerland/Vatican cutouts and smooth 3D waving.",
+    flags_catalog_heading: "Flag Sizes, Styles & Continents",
+    flags_catalog_sub: "Filter by category or search to explore all 6 flag sizes, 4 pole styles, wind controls, and 6 continent collections.",
+    flags_search_label: "Search features or continents",
+    flags_search_ph: "Search... (e.g. large, flagpole, horizontal, steel, europe, nepal)",
+    flags_empty: "No features or flags matched your search.",
+    flags_badge_all: (n) => `${n} Features & Collections`,
+    flags_step_1_desc: `Click the <strong>Download</strong> button above to download <code>${FLAGS_INDIRME_DOSYA_ADI}</code> (${FLAGS_DOSYA_BOYUTU}).`,
+    flags_step_3_title: "Enable in Your World",
+    flags_step_3_desc: "Enable both the Behavior and Resource packs for <em>World Flags</em> in your world settings. No experimental toggles required.",
+    flags_step_4_title: "Open Catalog & Place Flags",
+    flags_step_4_desc: "You receive the <strong>Flag Catalog</strong> on first spawn — right-click to pick from 198 flags and place any size. Left-click breaks in 1 hit; right-click customizes!",
     footer_disclaimer: "This site is unofficial and is not affiliated with Mojang or Microsoft."
   }
 };
@@ -1216,6 +1273,22 @@ const EKLENTILER = [
     aciklama: "Detaylı 3D hayatta kalma tarım modu! Doğada otomatik oluşan 10 mahsul ve 3 meyve ağacı, 17 işlenmiş ürün, 8 ihracat kasası, 5 yuvarlak 3D işleme makinesi (şişesiz ×2 verim), fenerli 3 pazar tezgâhı ve 4 elmas tüccarı, WASD kontrollü saydam camlı 3 traktör, doldukça yükselen 54 slot römork, 3 ataşman (Pulluk/Mibzer/Hasat), Otomatik Fıskiye, Korkuluk ve görsel Çiftlik Rehberi!",
     aciklama_en: "Detailed 3D survival farming add-on! 10 naturally spawning crops, 3 fruit trees, 17 processed goods, 8 export crates, 5 rounded 3D processing machines (×2 bottle-free yield), 3 lantern-lit market stalls with 4 diamond traders, 3 WASD-steered tractors with transparent glass, 54-slot trailer with rising cargo heap, 3 attachments, Auto Sprinkler, Scarecrow, and visual Farming Guide Book!",
     gorsel: "assets/ekran/banner_its_farming.jpg",
+    ikon: "ev_esyalari"
+  },
+  {
+    ad: "Dünya Bayrakları",
+    ad_en: "World Flags",
+    tur: "eklenti",
+    sayfa: "bayraklar.html",
+    surum: `v${FLAGS_SURUM}`,
+    surum_en: `v${FLAGS_SURUM}`,
+    oyunSurumu: FLAGS_OYUN_SURUMU,
+    etiket: "198 Ülke • Yatay & Direk • 3 Boyut • 3D Dalgalanma",
+    etiket_en: "198 Countries • Horizontal & Pole • 3 Sizes • 3D Wave",
+    durum: "yayinda",
+    aciklama: "198 ülke bayrağı (193 BM üyesi + Filistin, Vatikan, KKTC, Kosova, Tayvan)! Küçük / Orta / Büyük olmak üzere duvara asılı yatay ve 3 / 5.5 / 9 blok direkli 6 farklı 3D model, 9 parçalı kumaş rüzgar dalgalanması, 4 direk stili, 3 rüzgar hızı, şeffaf Nepal/İsviçre/Vatikan kesimleri, tek vuruşta kırılma ve gerçek bayrak ikonlu aramalı Bayrak Kataloğu!",
+    aciklama_en: "198 country flags (193 UN members + Palestine, Vatican City, Northern Cyprus, Kosovo & Taiwan)! 6 3D waving models (Small/Medium/Large horizontal wall-mounted & 3/5.5/9-block flagpoles), 9-segment cloth wind physics, 4 pole styles, 3 wind speeds, transparent Nepal/Switzerland/Vatican cutouts, 1-hit break, and searchable visual Flag Catalog!",
+    gorsel: "assets/ekran/banner_bayraklar.png",
     ikon: "ev_esyalari"
   },
   {
@@ -2886,7 +2959,7 @@ function pickLang(obj, field) {
 function applyStaticTranslations() {
   document.documentElement.lang = aktifDil;
   const page = document.body?.dataset?.page;
-  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : (page === "fps-boost" ? t("title_fps") : (page === "zoom" ? t("title_zoom") : (page === "raft" ? t("title_raft") : (page === "its-farming" ? t("title_farming") : t("title_ev"))))))))))))));
+  document.title = page === "home" ? t("title_home") : (page === "boss" ? t("title_boss") : (page === "vehicles" ? t("title_vehicles") : (page === "npc" ? t("title_npc") : (page === "silahlar" ? t("title_silahlar") : (page === "survival-plus" ? t("title_splus") : (page === "golemler" ? t("title_golem") : (page === "guvenlik" ? t("title_guvenlik") : (page === "hayvanlar" ? t("title_hayvanlar") : (page === "texture" ? t("title_texture") : (page === "fps-boost" ? t("title_fps") : (page === "zoom" ? t("title_zoom") : (page === "raft" ? t("title_raft") : (page === "its-farming" ? t("title_farming") : (page === "bayraklar" ? t("title_flags") : t("title_ev")))))))))))))));
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
@@ -3377,6 +3450,10 @@ function renderAll() {
     renderFarmingPage();
     return;
   }
+  if (page === "bayraklar") {
+    renderFlagsPage();
+    return;
+  }
   setupDownloadSection();
   renderFeatured();
   renderCategoryFilters();
@@ -3814,6 +3891,9 @@ function renderBossPage() {
   }
 }
 
+
+// ============================================================
+
 document.addEventListener("DOMContentLoaded", () => {
   setupLanguageToggle();
   setupGlobalNav();
@@ -3887,6 +3967,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (page === "its-farming") {
     setupFarmingSearch();
+    setupLightbox();
+    renderAll();
+    return;
+  }
+  if (page === "bayraklar") {
+    setupFlagsSearch();
     setupLightbox();
     renderAll();
     return;
@@ -4633,6 +4719,9 @@ function renderVehiclesPage() {
 
 
 // ============================================================
+
+
+// ============================================================
 // NPC Sayfası (Öne Çıkanlar + Katalog + Sürüm Notları + SSS)
 // ============================================================
 const NPC_ONE_CIKANLAR = [
@@ -4968,6 +5057,9 @@ function renderNpcPage() {
     });
   }
 }
+
+
+// ============================================================
 
 
 // ============================================================
@@ -5497,6 +5589,9 @@ function renderSilahlarPage() {
 
 
 // ============================================================
+
+
+// ============================================================
 // SRYC - Survival+ Sayfası Verileri ve Render
 // ============================================================
 const SPLUS_KATEGORILER = [
@@ -5965,6 +6060,9 @@ function renderSplusPage() {
   }
 }
 
+
+// ============================================================
+
 // ============================================================
 // SRYC - Madenci Golemler Sayfası Verileri ve Render
 // ============================================================
@@ -6350,6 +6448,9 @@ function renderGolemPage() {
     });
   }
 }
+
+
+// ============================================================
 
 
 // ============================================================
@@ -6903,6 +7004,9 @@ function renderGuvenlikPage() {
   }
 }
 
+
+// ============================================================
+
 // ============================================================
 // SRYC - Hayvanlar Modu Sayfası Verileri ve Render
 // ============================================================
@@ -7274,6 +7378,9 @@ function renderHayvanlarPage() {
   }
 }
 
+
+// ============================================================
+
 // ============================================================
 // SRYC Shader — Texture Pack Sayfası
 // ============================================================
@@ -7560,6 +7667,9 @@ function renderTexturePage() {
 
 
 // ============================================================
+
+
+// ============================================================
 // SRYC FPS Boost — Optimizasyon Texture Pack Sayfası
 // ============================================================
 const FPS_ONE_CIKANLAR = [
@@ -7819,6 +7929,9 @@ function renderFpsBoostPage() {
 
 
 // ============================================================
+
+
+// ============================================================
 // SRYC Zoom — Dürbünsüz Zoom Behavior Pack Sayfası
 // ============================================================
 const ZOOM_ONE_CIKANLAR = [
@@ -8053,6 +8166,9 @@ function renderZoomPage() {
     });
   }
 }
+
+
+// ============================================================
 
 
 // ============================================================
@@ -8332,6 +8448,9 @@ function renderRaftPage() {
   }
 }
 
+
+// ============================================================
+
 // ============================================================
 // Its Farming v1.4.3 — Detay Sayfası Verisi & Render
 // ============================================================
@@ -8599,6 +8718,271 @@ function renderFarmingPage() {
   const faqList = document.getElementById("farming-faq-list");
   if (faqList) {
     faqList.innerHTML = FARMING_SSS.map((item, index) => `
+      <div class="faq-item${index === 0 ? " open" : ""}">
+        <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
+          <span>${pickLang(item, "soru")}</span>
+          <span class="faq-icon" aria-hidden="true">${index === 0 ? "−" : "+"}</span>
+        </button>
+        <div class="faq-answer">${pickLang(item, "cevap")}</div>
+      </div>
+    `).join("");
+    faqList.querySelectorAll(".faq-question").forEach((b) => {
+      b.addEventListener("click", () => {
+        const parent = b.closest(".faq-item");
+        const isOpen = parent.classList.toggle("open");
+        b.setAttribute("aria-expanded", String(isOpen));
+        b.querySelector(".faq-icon").textContent = isOpen ? "−" : "+";
+      });
+    });
+  }
+}
+
+// ============================================================
+// Dünya Bayrakları v1.0.2 — Detay Sayfası Verisi & Render
+// ============================================================
+const FLAGS_ONE_CIKANLAR = [
+  {
+    ad: "198 Ülke Tek Eklentide",
+    ad_en: "198 Countries in One Pack",
+    aciklama: "193 BM üyesi + Filistin, Vatikan, KKTC, Kosova ve Tayvan! Tek 2048×2048 HD vektör atlasıyla düşük bellek ve sıfır bulanıklık.",
+    aciklama_en: "193 UN members + Palestine, Vatican City, Northern Cyprus, Kosovo & Taiwan — stored in a single crisp 2048×2048 atlas.",
+    gorsel: "assets/ekran/banner_bayraklar.png"
+  },
+  {
+    ad: "Avrupa Koleksiyonu (47 Ülke)",
+    ad_en: "Europe Collection (47 Countries)",
+    aciklama: "Türkiye, KKTC, Almanya, İngiltere, Fransa, İtalya, İspanya, Hollanda, İskandinav ülkeleri ve şeffaf kare İsviçre / Vatikan bayrakları.",
+    aciklama_en: "Turkey, Northern Cyprus, Germany, UK, France, Italy, Spain, Netherlands, Nordics, and true square transparent Switzerland / Vatican flags.",
+    gorsel: "assets/ekran/bayraklar_avrupa.png"
+  },
+  {
+    ad: "Asya & Okyanusya (62 Ülke)",
+    ad_en: "Asia & Oceania (62 Countries)",
+    aciklama: "Azerbaycan, Japonya, Güney Kore, Çin, Kazakistan, Türkmenistan, Filistin, güncel Suriye bayrağı ve çift üçgen kesimli şeffaf Nepal bayrağı.",
+    aciklama_en: "Azerbaijan, Japan, South Korea, China, Kazakhstan, Turkmenistan, Palestine, updated Syria flag, and transparent double-pennant Nepal flag.",
+    gorsel: "assets/ekran/bayraklar_asya.png"
+  },
+  {
+    ad: "Afrika & Amerika (89 Ülke)",
+    ad_en: "Africa & Americas (89 Countries)",
+    aciklama: "ABD, Kanada, Brezilya, Meksika, Arjantin, güncel lacivert Honduras, Güney Afrika, Kenya, Fas, Tunus, Cezayir, Nijerya ve tüm kıta ülkeleri.",
+    aciklama_en: "USA, Canada, Brazil, Mexico, Argentina, updated navy Honduras, South Africa, Kenya, Morocco, Tunisia, Algeria, Nigeria, and every nation across both continents.",
+    gorsel: "assets/ekran/bayraklar_afrika_amerika.png"
+  }
+];
+
+const FLAGS_OGELER = [
+  { kat: "Boyutlar", kat_en: "Sizes", ad: "Küçük Yatay Bayrak", ad_en: "Small Horizontal Flag", ozet: "1.5 × 1 blok duvar askılı bayrak; pirinç uç kapaklı askı çubuğu ve öne doğru hafif dalgalanma.", ozet_en: "1.5 × 1 block wall-mounted flag with brass-capped top rod and gentle outward ripple." },
+  { kat: "Boyutlar", kat_en: "Sizes", ad: "Orta Yatay Bayrak", ad_en: "Medium Horizontal Flag", ozet: "3 × 2 blok duvar askılı bayrak; ev, kale, elçilik ve mağaza cepheleri için ideal ölçü.", ozet_en: "3 × 2 block wall-mounted flag ideal for houses, castles, embassies, and storefronts." },
+  { kat: "Boyutlar", kat_en: "Sizes", ad: "Büyük Yatay Bayrak", ad_en: "Large Horizontal Flag", ozet: "6 × 4 blok dev duvar bayrağı; stadyum, belediye binası ve anıt cepheleri için.", ozet_en: "6 × 4 block giant wall flag for stadiums, city halls, and monument facades." },
+  { kat: "Boyutlar", kat_en: "Sizes", ad: "Küçük Direk Bayrak", ad_en: "Small Flagpole Flag", ozet: "3 blok yüksekliğinde 8-gen direk + 1.5 × 1 blok dalgalanan bayrak ve taş/granit kaide.", ozet_en: "3-block octagonal pole with pedestal base and waving 1.5 × 1 block flag." },
+  { kat: "Boyutlar", kat_en: "Sizes", ad: "Orta Direk Bayrak", ad_en: "Medium Flagpole Flag", ozet: "5.5 blok direk + 3 × 2 blok dalgalanan bayrak, halat ipi ve altın topuz.", ozet_en: "5.5-block pole with halyard rope, gold finial sphere, and waving 3 × 2 block flag." },
+  { kat: "Boyutlar", kat_en: "Sizes", ad: "Büyük Direk Bayrak", ad_en: "Large Flagpole Flag", ozet: "9 blok anıtsal direk + 6 × 4 blok heybetli dalgalanan bayrak; meydanlar ve kaleler için.", ozet_en: "9-block monumental flagpole with 6 × 4 block waving flag for plazas and castles." },
+  { kat: "Stiller", kat_en: "Styles", ad: "4 Direk / Askı Stili", ad_en: "4 Pole / Rod Styles", ozet: "Gümüş Çelik, Klasik Beyaz, Koyu Bronz/Demir ve Meşe Ahşap malzemeleri arasında sağ tıkla anında geç.", ozet_en: "Switch instantly via right-click between Brushed Steel, Classic White, Dark Bronze, and Oak Wood." },
+  { kat: "Stiller", kat_en: "Styles", ad: "3 Rüzgar Seviyesi", ad_en: "3 Wind Levels", ozet: "Durgun, Hafif Rüzgar ve Güçlü Rüzgar — tamamen istemci tarafında Molang fiziğiyle akıcı animasyon.", ozet_en: "Calm, Breeze, and Strong Wind — silky smooth client-side Molang animation with zero server lag." },
+  { kat: "Katalog", kat_en: "Catalog", ad: "Aramalı Görsel Bayrak Kataloğu", ad_en: "Searchable Visual Flag Catalog", ozet: "Türkçe/İngilizce isim veya ISO kodu (TR, DE, JP, US, KKTC) ile ara; her buton gerçek bayrak ikonunu gösterir.", ozet_en: "Search by name or ISO code (TR, DE, JP, US, KKTC); every button displays the real flag icon." },
+  { kat: "Katalog", kat_en: "Catalog", ad: "Tek Vuruşta Kırılma & Hızlı Ayar", ad_en: "1-Hit Break & Quick Controls", ozet: "Sol tıkla tek vuruşta kır (Hayatta kalmada eşya düşer); sağ tıkla ülke/boyut/yön/rüzgar/stil değiştir.", ozet_en: "Left-click breaks in 1 hit (drops item in Survival); right-click edits country, size, rotation, wind & pole style." },
+  { kat: "Kıtalar", kat_en: "Continents", ad: "Avrupa (47 Ülke)", ad_en: "Europe (47 Countries)", ozet: "Türkiye, KKTC, Almanya, Birleşik Krallık, Fransa, İtalya, İspanya, Yunanistan, İsviçre, Vatikan ve tüm Avrupa.", ozet_en: "Turkey, Northern Cyprus, Germany, UK, France, Italy, Spain, Greece, Switzerland, Vatican City & all of Europe." },
+  { kat: "Kıtalar", kat_en: "Continents", ad: "Asya (48 Ülke) & Okyanusya (14 Ülke)", ad_en: "Asia (48) & Oceania (14)", ozet: "Azerbaycan, Filistin, Japonya, Güney Kore, Kazakistan, Suriye, Nepal, Tayvan, Avustralya, Yeni Zelanda ve dahası.", ozet_en: "Azerbaijan, Palestine, Japan, South Korea, Kazakhstan, Syria, Nepal, Taiwan, Australia, New Zealand & more." },
+  { kat: "Kıtalar", kat_en: "Continents", ad: "Afrika (54 Ülke) & Amerika (35 Ülke)", ad_en: "Africa (54) & Americas (35)", ozet: "Mısır, Fas, Cezayir, Tunus, Güney Afrika, Kenya, ABD, Kanada, Brezilya, Meksika, Arjantin ve tüm kıta devletleri.", ozet_en: "Egypt, Morocco, Algeria, Tunisia, South Africa, Kenya, USA, Canada, Brazil, Mexico, Argentina & all nations." }
+];
+
+const FLAGS_SURUM_NOTLARI = [
+  {
+    surum: "v1.0.2",
+    tarih: "02.01.2027",
+    maddeler: [
+      "Minecraft Bedrock sol-elli UV yönü düzeltildi: direk ve duvar bayraklarında tüm 9 kumaş şeridi ön ve arka yüzde kesintisiz birleşiyor.",
+      "Yatay duvar bayrakları her yönde (Kuzey/Güney/Doğu/Batı) soldan sağa doğru okunacak şekilde hizalandı."
+    ],
+    maddeler_en: [
+      "Fixed Bedrock left-handed UV orientation: all 9 cloth segments now align seamlessly on both front and back faces of flagpole and horizontal flags.",
+      "Wall-mounted horizontal flags now read left-to-right correctly on all cardinal wall directions."
+    ]
+  },
+  {
+    surum: "v1.0.1",
+    tarih: "02.01.2027",
+    maddeler: [
+      "Tek vuruşta kırılma eklendi (Hayatta kalmada ülke bilgisiyle eşya düşer, Yaratıcıda temizce kalkar).",
+      "Türk bayrağı, KKTC, Cezayir, Tunus ve Libya yıldız açıları hilalin merkezine bakacak şekilde 180° düzeltildi.",
+      "6 bayrak eşyası ikonu tüm 198 ülkeyle uyumlu nötr tasarıma güncellendi."
+    ],
+    maddeler_en: [
+      "Added instant 1-hit breaking (drops the country-specific flag item in Survival; cleans up in Creative).",
+      "Fixed crescent-and-star rotation (180°) on Turkey, Northern Cyprus, Algeria, Tunisia, and Libya flags.",
+      "Updated all 6 flag item icons to a clean universal design compatible with all 198 countries."
+    ]
+  },
+  {
+    surum: "v1.0.0",
+    tarih: "02.01.2027",
+    maddeler: [
+      "İlk sürüm: 198 ülke bayrağı, 6 farklı 3D model (Küçük/Orta/Büyük yatay ve direk), 4 direk stili, 3 rüzgar seviyesi.",
+      "Gerçek bayrak ikonlu, aramalı ve kıta filtreli Bayrak Kataloğu + Survival üretim tarifleri."
+    ],
+    maddeler_en: [
+      "Initial release: 198 country flags, 6 3D waving models (Small/Medium/Large horizontal & pole), 4 pole styles, 3 wind levels.",
+      "Searchable Flag Catalog with real flag icons, continent filters, and Survival crafting recipes."
+    ]
+  }
+];
+
+const FLAGS_SSS = [
+  {
+    soru: "Bayrağın ülkesini veya boyutunu sonradan değiştirebilir miyim?",
+    soru_en: "Can I change a flag's country or size after placing it?",
+    cevap: "Evet! Yerleştirilmiş herhangi bir bayrağa <strong>sağ tıklayarak</strong> açılan menüden 198 ülke arasından seçim yapabilir, boyut/tip (Yatay ↔ Direk, Küçük/Orta/Büyük), rüzgar hızı, direk stili ve 45°/90° açısını değiştirebilirsin.",
+    cevap_en: "Yes! <strong>Right-click</strong> any placed flag to change its country (198 choices), size/mode (Horizontal ↔ Pole), wind speed, pole style, or rotation angle."
+  },
+  {
+    soru: "Bayrakları nasıl kırıp toplayabilirim?",
+    soru_en: "How do I break or pick up placed flags?",
+    cevap: "Bayrağa <strong>sol tıkla tek bir vuruş</strong> yapman yeterli; anında kırılır ve Hayatta Kalma modunda aynı ülke bilgisiyle yere düşer. Alternatif olarak <strong>Eğil + Sağ tık</strong> ile doğrudan envanterine toplayabilirsin.",
+    cevap_en: "A single <strong>left-click hit</strong> breaks any flag immediately and drops it in Survival with its country intact. You can also <strong>Sneak + Right-click</strong> to pick it up directly."
+  },
+  {
+    soru: "Ek deneysel ayar gerekiyor mu? Diğer modlarla çakışır mı?",
+    soru_en: "Are experimental toggles needed? Is it compatible with other add-ons?",
+    cevap: "Ek deneysel ayar gerekmez. Tüm 198 bayrak tek bir 2048×2048 atlas içinde tutulduğu için toplam doku tutamacı sayısı düşüktür (208); Its Farming, Ev Eşyaları, Vehicles vb. paketlerle rahatça birlikte çalışır.",
+    cevap_en: "No experimental toggles needed. All 198 flags share a single 2048×2048 atlas (only 208 total texture handles), so it runs smoothly alongside other large add-ons."
+  }
+];
+
+let flagsAktifKategori = "Tümü";
+let flagsArama = "";
+
+function setupFlagsSearch() {
+  const input = document.getElementById("flags-search");
+  if (!input || input.dataset.bound) return;
+  input.dataset.bound = "1";
+  input.addEventListener("input", () => {
+    flagsArama = input.value;
+    renderFlagsItems();
+  });
+}
+
+function renderFlagsItems() {
+  const grid = document.getElementById("flags-items-grid");
+  const empty = document.getElementById("flags-items-empty");
+  const badge = document.getElementById("flags-count-badge");
+  if (!grid) return;
+
+  const locale = aktifDil === "en" ? "en-US" : "tr-TR";
+  const q = flagsArama.trim().toLocaleLowerCase(locale);
+  const filtered = FLAGS_OGELER.filter((item) => {
+    const kMatch = flagsAktifKategori === "Tümü" || item.kat === flagsAktifKategori;
+    if (!kMatch) return false;
+    if (!q) return true;
+    const hay = `${item.ad} ${item.ad_en || ""} ${item.kat} ${item.kat_en || ""} ${item.ozet} ${item.ozet_en || ""}`.toLocaleLowerCase(locale);
+    return hay.includes(q);
+  });
+
+  if (badge) badge.textContent = t("flags_badge_all")(FLAGS_OGELER.length);
+  if (filtered.length === 0) {
+    grid.innerHTML = "";
+    if (empty) empty.hidden = false;
+    return;
+  }
+  if (empty) empty.hidden = true;
+  grid.innerHTML = filtered.map((item) => `
+    <article class="item-card">
+      <div class="item-body">
+        <span class="item-cat">${aktifDil === "en" ? item.kat_en : item.kat}</span>
+        <h3>${pickLang(item, "ad")}</h3>
+        <p>${pickLang(item, "ozet")}</p>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderFlagsPage() {
+  const dlBtn = document.getElementById("flags-download-btn");
+  const dlText = document.getElementById("flags-download-btn-text");
+  const zipBtn = document.getElementById("flags-download-zip-btn");
+  const zipText = document.getElementById("flags-download-zip-btn-text");
+  const note = document.getElementById("flags-download-note");
+  const badge = document.getElementById("flags-hero-badge");
+  const metaV = document.getElementById("flags-meta-version");
+  const metaS = document.getElementById("flags-meta-size");
+  const metaG = document.getElementById("flags-meta-game");
+
+  if (dlBtn) { dlBtn.href = FLAGS_INDIRME_YOLU; dlBtn.download = FLAGS_INDIRME_DOSYA_ADI; }
+  if (zipBtn) { zipBtn.href = FLAGS_INDIRME_ZIP_YOLU; zipBtn.download = FLAGS_INDIRME_ZIP_ADI; }
+  if (dlText) dlText.textContent = t("flags_btn_download");
+  if (zipText) zipText.textContent = t("flags_btn_download_zip");
+  if (badge) badge.textContent = t("flags_hero_badge");
+  if (metaV) metaV.textContent = `v${FLAGS_SURUM}`;
+  if (metaS) metaS.textContent = FLAGS_DOSYA_BOYUTU;
+  if (metaG) metaG.textContent = FLAGS_OYUN_SURUMU;
+
+  if (dlBtn && !dlBtn.dataset.bound) {
+    dlBtn.dataset.bound = "1";
+    dlBtn.addEventListener("click", () => { if (note) note.textContent = t("flags_downloading"); });
+    if (zipBtn) zipBtn.addEventListener("click", () => { if (note) note.textContent = t("flags_downloading_zip"); });
+  }
+
+  const featGrid = document.getElementById("flags-featured-grid");
+  if (featGrid) {
+    featGrid.innerHTML = FLAGS_ONE_CIKANLAR.map((item) => {
+      const ad = pickLang(item, "ad");
+      const aciklama = pickLang(item, "aciklama");
+      const imgSrc = item.gorsel || "assets/ekran/banner_bayraklar.png";
+      return `
+        <article class="featured-card">
+          <div class="featured-media"><img src="${imgSrc}" alt="${ad}" loading="lazy" data-lightbox-src="${imgSrc}" data-lightbox-caption="${ad}" /></div>
+          <div class="featured-body">
+            <h3>${ad}</h3>
+            <p>${aciklama}</p>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const filters = document.getElementById("flags-category-filters");
+  if (filters) {
+    const cats = [
+      { key: "Tümü", label: aktifDil === "en" ? "All" : "Tümü" },
+      { key: "Boyutlar", label: aktifDil === "en" ? "Sizes" : "Boyutlar" },
+      { key: "Stiller", label: aktifDil === "en" ? "Styles" : "Stiller" },
+      { key: "Katalog", label: aktifDil === "en" ? "Catalog" : "Katalog" },
+      { key: "Kıtalar", label: aktifDil === "en" ? "Continents" : "Kıtalar" }
+    ];
+    filters.innerHTML = cats.map((c) => `
+      <button type="button" class="filter-btn${flagsAktifKategori === c.key ? " active" : ""}" data-cat="${c.key}" role="tab" aria-selected="${flagsAktifKategori === c.key}">
+        ${c.label}
+      </button>
+    `).join("");
+    filters.querySelectorAll(".filter-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        flagsAktifKategori = b.dataset.cat;
+        renderFlagsPage();
+      });
+    });
+  }
+
+  renderFlagsItems();
+
+  const changelog = document.getElementById("flags-changelog-list");
+  if (changelog) {
+    changelog.innerHTML = FLAGS_SURUM_NOTLARI.map((entry) => {
+      const list = aktifDil === "en" ? entry.maddeler_en : entry.maddeler;
+      return `
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <span class="changelog-version">${entry.surum}</span>
+            <span class="changelog-date">${entry.tarih}</span>
+          </div>
+          <ul class="changelog-items">${list.map((m) => `<li>${m}</li>`).join("")}</ul>
+        </article>
+      `;
+    }).join("");
+  }
+
+  const faqList = document.getElementById("flags-faq-list");
+  if (faqList) {
+    faqList.innerHTML = FLAGS_SSS.map((item, index) => `
       <div class="faq-item${index === 0 ? " open" : ""}">
         <button class="faq-question" type="button" aria-expanded="${index === 0 ? "true" : "false"}">
           <span>${pickLang(item, "soru")}</span>
